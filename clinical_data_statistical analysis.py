@@ -311,7 +311,4 @@ fig.tight_layout()
 fig.savefig(os.path.join(FIG_DIR, "fig06_rank_biserial_summary.png"), dpi=160)
 plt.close(fig)
 
-print(f"\nWrote {RESULTS_DIR}/chi_square_results.csv ({len(chi_df)} tests)")
-print(f"Wrote {RESULTS_DIR}/continuous_results.csv ({len(cont_df)} tests)")
-print(f"Wrote 6 figures to {FIG_DIR}/")
 
