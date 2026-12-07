@@ -326,8 +326,7 @@ ORDER BY wc.weight_class, rank_within_weight_class;
 -- ============================================================================
 
 -- 5. Rank all medications across the overall patient population, by how many
--- DISTINCT patients each drug reaches (not raw prescription count -- see
--- explanation doc)
+-- DISTINCT patients each drug reaches 
 SELECT
     medication,
     COUNT(*)                                              AS n_prescriptions,
